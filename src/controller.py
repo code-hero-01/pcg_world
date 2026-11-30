@@ -11,10 +11,10 @@ from validator import WorldValidator
 
 
 class Controller:
-    def __init__(self, world : World, kg : WorldKG, translator = Translator, log_callback = None):
+    def __init__(self, world : World, kg : WorldKG, translator : Translator | None = None, log_callback = None):
         self.world = world
         self.kg = kg
-        self.translator = translator
+        self.translator = translator if translator is not None else Translator(kg)
 
         self.log_callback = log_callback
 
