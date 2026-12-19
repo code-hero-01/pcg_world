@@ -30,7 +30,8 @@
 - biomes: classify based on height and moisture
 - rivers: A* with heuristic rewarding downhill traversal, punishing uphill
 - roads: A* with heuristic punishing steep elevation change
-<img width="863" height="870" alt="image" src="https://github.com/user-attachments/assets/cf5dafc3-f92a-4e25-8cfe-84ca7077261b" />
+<img width="864" height="870" alt="image" src="https://github.com/user-attachments/assets/c0ee424a-1443-4470-a323-4c19c84650a0" />
+
 
 ## GUI
 - dearPyGui GUI to view world and graph editor
